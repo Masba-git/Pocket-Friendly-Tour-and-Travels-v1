@@ -1,0 +1,69 @@
+/* Animation Area */
+.animation-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* Clouds Animation */
+.clouds {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../images/clouds.png');
+    background-size: cover;
+    animation: cloudMovement 50s linear infinite;
+}
+
+@keyframes cloudMovement {
+    0% { background-position: 0 0; }
+    100% { background-position: -2000px 0; }
+}
+
+/* Birds Animation */
+.birds {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: url('../images/birds.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: birdFlight 20s linear infinite;
+}
+
+@keyframes birdFlight {
+    0% { 
+        transform: translateX(-200px) translateY(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% { 
+        transform: translateX(calc(100vw + 200px)) translateY(-50px);
+        opacity: 0;
+    }
+}
+
+/* Mountains Background */
+.mountains {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    background: url('../images/mountains.png');
+    background-size: cover;
+    background-position: bottom;
+}

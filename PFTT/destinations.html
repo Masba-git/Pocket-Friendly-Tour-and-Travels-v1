@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Destinations - Pocket Friendly Tour and Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Pocket Friendly Tour and Travels</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html" class="active">Tourist Destinations</a></li>
+            <li><a href="plan.html">Plan a Tour</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Destinations Hero -->
+    <section class="destinations-hero">
+        <div class="hero-content">
+            <h1>Explore Beautiful Destinations</h1>
+            <p>Discover the most amazing places in Bangladesh with our curated tours</p>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-grid">
+        <div class="container">
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hill">Hill Stations</button>
+                <button class="filter-btn" data-filter="beach">Beaches</button>
+                <button class="filter-btn" data-filter="historical">Historical</button>
+                <button class="filter-btn" data-filter="forest">Forests</button>
+            </div>
+
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <div class="destination-card" data-category="hill">
+                    <div class="card-image">
+                        <img src="images/sajek.jpg" alt="Sajek Valley">
+                        <div class="rating">4.8 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sajek Valley</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Rangamati</p>
+                        <p class="description">The queen of hills & roof of Rangamati with amazing cloud views.</p>
+                        <div class="price">From ৳5,000</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="destination-card" data-category="beach">
+                    <div class="card-image">
+                        <img src="images/cox.jpg" alt="Cox's Bazar">
+                        <div class="rating">4.9 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cox's Bazar</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Chittagong</p>
+                        <p class="description">World's longest natural sea beach with golden sands.</p>
+                        <div class="price">From ৳6,500</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="destination-card" data-category="historical">
+                    <div class="card-image">
+                        <img src="images/shat-gombuj.jpg" alt="Shat Gombuj Mosque">
+                        <div class="rating">4.7 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Shat Gombuj Mosque</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Bagerhat</p>
+                        <p class="description">UNESCO World Heritage Site with 60 pillars & 77 domes.</p>
+                        <div class="price">From ৳4,200</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="destination-card" data-category="forest">
+                    <div class="card-image">
+                        <img src="images/sundarban.jpg" alt="Sundarbans">
+                        <div class="rating">4.9 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sundarbans</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Khulna</p>
+                        <p class="description">Largest mangrove forest and home of Royal Bengal Tiger.</p>
+                        <div class="price">From ৳7,800</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="destination-card" data-category="hill">
+                    <div class="card-image">
+                        <img src="images/bandarban.jpg" alt="Bandarban">
+                        <div class="rating">4.8 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bandarban</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Chittagong</p>
+                        <p class="description">Land of hills, waterfalls and tribal culture.</p>
+                        <div class="price">From ৳6,200</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="destination-card" data-category="beach">
+                    <div class="card-image">
+                        <img src="images/saint-martin.jpg" alt="Saint Martin's Island">
+                        <div class="rating">4.9 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Saint Martin's Island</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Cox's Bazar</p>
+                        <p class="description">The only coral island in Bangladesh with crystal clear water.</p>
+                        <div class="price">From ৳8,500</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="destination-card" data-category="historical">
+                    <div class="card-image">
+                        <img src="images/paharpur.jpg" alt="Paharpur">
+                        <div class="rating">4.6 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Paharpur Buddhist Vihara</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Naogaon</p>
+                        <p class="description">Largest Buddhist monastery south of the Himalayas.</p>
+                        <div class="price">From ৳5,500</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="destination-card" data-category="forest">
+                    <div class="card-image">
+                        <img src="images/lawachara.jpg" alt="Lawachara National Park">
+                        <div class="rating">4.5 <i class="fas fa-star"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lawachara National Park</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Moulvibazar</p>
+                        <p class="description">Evergreen forest with diverse wildlife and walking trails.</p>
+                        <div class="price">From ৳4,800</div>
+                        <a href="plan.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nearby Attractions -->
+    <section class="nearby-attractions">
+        <div class="container">
+            <h2>Popular Nearby Attractions</h2>
+            <div class="attractions-slider">
+                <div class="attraction-item">
+                    <img src="images/inani.jpg" alt="Inani Beach">
+                    <h4>Inani Beach</h4>
+                    <p>Near Cox's Bazar with coral stones</p>
+                </div>
+                <div class="attraction-item">
+                    <img src="images/nilgiri.jpg" alt="Nilgiri">
+                    <h4>Nilgiri</h4>
+                    <p>Scenic hill station near Bandarban</p>
+                </div>
+                <div class="attraction-item">
+                    <img src="images/kaptai.jpg" alt="Kaptai Lake">
+                    <h4>Kaptai Lake</h4>
+                    <p>Largest man-made lake near Rangamati</p>
+                </div>
+                <div class="attraction-item">
+                    <img src="images/kuakata.jpg" alt="Kuakata">
+                    <h4>Kuakata</h4>
+                    <p>Beach to see both sunrise & sunset</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Making travel accessible and enjoyable for everyone since 2010.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="plan.html">Plan a Tour</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Pocket Friendly Tour and Travels. All Rights Reserved.</p>
+            <p>Develop by MD.MASBA UR RAHAMAN</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Filter destinations
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                const cards = document.querySelectorAll('.destination-card');
+                
+                cards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
